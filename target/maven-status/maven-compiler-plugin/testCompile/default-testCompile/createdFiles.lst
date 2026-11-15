@@ -1,2 +1,4 @@
+carservice\CarServiceIntegrationTest.class
 carservice\CarServiceTest.class
 carservice\RepairOrderTest.class
+carservice\PricingPolicyTest.class

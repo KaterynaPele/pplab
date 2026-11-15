@@ -1,1 +1,17 @@
 carservice\DefaultPricingPolicy.class
+carservice\PricingPolicy.class
+carservice\RepairOrder.class
+carservice\ClientRepository.class
+carservice\MechanicRepository.class
+carservice\BusinessException.class
+carservice\CarRepository.class
+carservice\CorporateClient.class
+carservice\RepairOrderRepository.class
+carservice\Client.class
+carservice\Specialization.class
+carservice\Work.class
+carservice\CarService.class
+carservice\CarServiceDemo.class
+carservice\Mechanic.class
+carservice\Car.class
+carservice\OrderStatus.class

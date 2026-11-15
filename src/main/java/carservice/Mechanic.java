@@ -1,10 +1,26 @@
 package carservice;
 
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "mechanics")
 public class Mechanic {
-    private final String id;
-    private final String name;
-    private final Specialization specialization;
+
+    @Id
+    private String id;
+
+    @Column(nullable = false)
+    private String name;
+
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false, length = 50)
+    private Specialization specialization;
+
+    @Column(name = "is_busy", nullable = false)
     private boolean busy = false;
+
+    protected Mechanic() {
+    }
 
     public Mechanic(String id, String name, Specialization specialization) {
         if (id == null || id.isBlank()) throw new BusinessException("Mechanic ID cannot be empty");
@@ -18,12 +34,19 @@ public class Mechanic {
     public String getId() {
         return id;
     }
+
     public String getName() {
         return name;
     }
+
+    public Specialization getSpecialization() {
+        return specialization;
+    }
+
     public boolean isBusy() {
         return busy;
     }
+
     public void setBusy(boolean busy) {
         this.busy = busy;
     }

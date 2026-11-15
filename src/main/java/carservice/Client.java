@@ -1,8 +1,22 @@
 package carservice;
 
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "clients")
+@Inheritance(strategy = InheritanceType.SINGLE_TABLE)
+@DiscriminatorColumn(name = "dtype", discriminatorType = DiscriminatorType.STRING)
+@DiscriminatorValue("Client")
 public class Client {
-    private final String id;
-    private final String name;
+
+    @Id
+    private String id;
+
+    @Column(nullable = false)
+    private String name;
+
+    protected Client() {
+    }
 
     public Client(String id, String name) {
         if (id == null || id.isBlank()) throw new BusinessException("Client id cannot be empty");
@@ -19,6 +33,7 @@ public class Client {
         return name;
     }
 
+    @Override
     public String toString() {
         return "Client{" + id + " - " + name + "}";
     }
