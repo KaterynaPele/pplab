@@ -1,0 +1,236 @@
+{
+  "info": {
+    "name": "Car Service API (Lab 4)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01. Register Regular Client (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"CL-101\",\n  \"name\": \"Олена Ковальчук\"\n}"
+        },
+        "url": "http://localhost:8080/api/clients"
+      }
+    },
+    {
+      "name": "02. Register Corporate Client (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"CL-CORP-1\",\n  \"name\": \"ТОВ Логістик Транс\",\n  \"partsDiscount\": 10.00,\n  \"laborDiscount\": 15.00\n}"
+        },
+        "url": "http://localhost:8080/api/clients"
+      }
+    },
+    {
+      "name": "03. Register Car (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"vin\": \"WBA3A5C50DF123456\",\n  \"make\": \"BMW\",\n  \"model\": \"328i\",\n  \"year\": 2020,\n  \"ownerId\": \"CL-CORP-1\"\n}"
+        },
+        "url": "http://localhost:8080/api/cars"
+      }
+    },
+    {
+      "name": "04. [Error] Duplicate VIN (409 Conflict)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"vin\": \"WBA3A5C50DF123456\",\n  \"make\": \"BMW\",\n  \"model\": \"328i\",\n  \"year\": 2020,\n  \"ownerId\": \"CL-CORP-1\"\n}"
+        },
+        "url": "http://localhost:8080/api/cars"
+      }
+    },
+    {
+      "name": "05. Register Mechanic (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"MECH-1\",\n  \"name\": \"Тарас Мельник\",\n  \"specialization\": \"ENGINE\"\n}"
+        },
+        "url": "http://localhost:8080/api/mechanics"
+      }
+    },
+    {
+      "name": "06. Create Order ORD-1001 (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orderId\": \"ORD-1001\",\n  \"vin\": \"WBA3A5C50DF123456\"\n}"
+        },
+        "url": "http://localhost:8080/api/orders"
+      }
+    },
+    {
+      "name": "07. [Error] Approve Empty Order (422)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/approve"
+      }
+    },
+    {
+      "name": "08. Add Works Batch to ORD-1001 (200)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"works\": [\n    {\n      \"description\": \"Заміна моторної оливи та фільтра\",\n      \"partsCost\": 1500.00,\n      \"laborCost\": 600.00\n    },\n    {\n      \"description\": \"Діагностика та заміна свічок запалювання\",\n      \"partsCost\": 2000.00,\n      \"laborCost\": 800.00\n    }\n  ]\n}"
+        },
+        "url": "http://localhost:8080/api/orders/ORD-1001/works/batch"
+      }
+    },
+    {
+      "name": "09. Diagnose Order ORD-1001 (200)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/diagnose"
+      }
+    },
+    {
+      "name": "10. Approve Order ORD-1001 (200)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/approve"
+      }
+    },
+    {
+      "name": "11. [Error] Start Without Mechanic (422)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/start"
+      }
+    },
+    {
+      "name": "12. Assign Mechanic MECH-1 (200)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mechanicId\": \"MECH-1\"\n}"
+        },
+        "url": "http://localhost:8080/api/orders/ORD-1001/assign-mechanic"
+      }
+    },
+    {
+      "name": "13. Start Order ORD-1001 (200)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/start"
+      }
+    },
+    {
+      "name": "14. Create Second Order ORD-1002 (201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orderId\": \"ORD-1002\",\n  \"vin\": \"WBA3A5C50DF123456\"\n}"
+        },
+        "url": "http://localhost:8080/api/orders"
+      }
+    },
+    {
+      "name": "15. Add Work & Approve ORD-1002",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Балансування коліс\",\n  \"partsCost\": 100.00,\n  \"laborCost\": 400.00\n}"
+        },
+        "url": "http://localhost:8080/api/orders/ORD-1002/works"
+      }
+    },
+    {
+      "name": "16. Approve ORD-1002 (200)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1002/approve"
+      }
+    },
+    {
+      "name": "17. [Error] Assign Busy Mechanic MECH-1 (422)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mechanicId\": \"MECH-1\"\n}"
+        },
+        "url": "http://localhost:8080/api/orders/ORD-1002/assign-mechanic"
+      }
+    },
+    {
+      "name": "18. [Error] Complete Order With Unfinished Works (422)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/complete"
+      }
+    },
+    {
+      "name": "19. Complete Work 0 & Work 1 (200)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/works/0/complete"
+      }
+    },
+    {
+      "name": "20. Complete Work 1 (200)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/works/1/complete"
+      }
+    },
+    {
+      "name": "21. Complete Order ORD-1001 (200)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/complete"
+      }
+    },
+    {
+      "name": "22. [Error] Modify Completed Order (422)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Мийка кузова\",\n  \"partsCost\": 0.00,\n  \"laborCost\": 300.00\n}"
+        },
+        "url": "http://localhost:8080/api/orders/ORD-1001/works"
+      }
+    },
+    {
+      "name": "23. [Error] Forbidden Transition COMPLETED -> CANCELLED (422)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/orders/ORD-1001/cancel"
+      }
+    },
+    {
+      "name": "24. Get Completed Orders (200)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/orders?status=COMPLETED"
+      }
+    }
+  ]
+}

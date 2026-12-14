@@ -1,22 +1,20 @@
-# Car Service Management System 
+# Система управління автосервісом (Car Service Management System)
 
-## Requirements
-- **Java**: 17 or higher
-- **Build Tool**: Apache Maven 3.8+
+Вебзастосунок на базі **Spring Boot 4**, **PostgreSQL** та **Flyway** для обліку клієнтів, автомобілів, механіків і повного життєвого циклу замовлень на ремонт через REST API.
 
-## How to Build and Run
+## Вимоги
+- **Java**: 25
+- **Збірка**: Apache Maven 3.9+ або вбудований Maven Wrapper (`.\mvnw`)
+- **База даних**: PostgreSQL 16+ (для локального запуску застосунку)
+- **Docker Desktop**: для автоматичного запуску PostgreSQL у Testcontainers під час інтеграційних та E2E-тестів
 
-### 1. Compile the Project
+---
+
+## Збірка та запуск застосунку
+
+### 1. Підготовка бази даних
+Створіть локальну базу даних PostgreSQL `car_service_db` відповідно до налаштувань у `src/main/resources/application.yml`. Під час запуску застосунку **Flyway** автоматично застосує міграції з `src/main/resources/db/migration`.
+
+### 2. Компіляція проєкту
 ```bash
-mvn clean compile
-```
-
-### 2. Run all Unit Tests
-```bash
-.\mvnw test
-```
-
-### 3. Run the Demonstration App (CarServiceDemo)
-```bash
-mvn exec:java -Dexec.mainClass="carservice.CarServiceDemo"
-```
+.\mvnw clean compile

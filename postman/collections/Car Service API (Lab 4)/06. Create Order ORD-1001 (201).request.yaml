@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8080/api/orders
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "orderId": "ORD-1001",
+      "vin": "WBA3A5C50DF123456"
+    }
+order: 6000

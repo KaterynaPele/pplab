@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8080/api/mechanics
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "id": "MECH-1",
+      "name": "Тарас Мельник",
+      "specialization": "ENGINE"
+    }
+order: 5000

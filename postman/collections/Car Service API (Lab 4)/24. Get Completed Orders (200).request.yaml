@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:8080/api/orders?status=COMPLETED
+method: GET
+queryParams:
+  status: COMPLETED
+order: 24000

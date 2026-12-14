@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8080/api/orders/ORD-1002/works
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "description": "Балансування коліс",
+      "partsCost": 100.00,
+      "laborCost": 400.00
+    }
+order: 15000

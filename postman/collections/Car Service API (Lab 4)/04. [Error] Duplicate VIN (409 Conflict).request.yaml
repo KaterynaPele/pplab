@@ -1,0 +1,16 @@
+$kind: http-request
+url: http://localhost:8080/api/cars
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "vin": "WBA3A5C50DF123456",
+      "make": "BMW",
+      "model": "328i",
+      "year": 2020,
+      "ownerId": "CL-CORP-1"
+    }
+order: 4000

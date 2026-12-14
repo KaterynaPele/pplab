@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8080/api/clients
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "id": "CL-CORP-1",
+      "name": "ТОВ Логістик Транс",
+      "partsDiscount": 10.00,
+      "laborDiscount": 15.00
+    }
+order: 2000

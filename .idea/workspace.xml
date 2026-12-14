@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9a632474-265a-46bb-b993-2b38b5a00215" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/BusinessException.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/exception/BusinessException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/Car.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/CarRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/repositories/CarRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/CarService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/services/CarService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/CarServiceDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/CarServiceDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/Client.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/Client.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/ClientRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/repositories/ClientRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/CorporateClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/CorporateClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/DefaultPricingPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/DefaultPricingPolicy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/Mechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/Mechanic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/MechanicRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/repositories/MechanicRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/OrderStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/OrderStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/PricingPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/PricingPolicy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/RepairOrder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/RepairOrder.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/RepairOrderRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/repositories/RepairOrderRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/Specialization.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/Specialization.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/carservice/Work.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/carservice/model/Work.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/db/migration/V1__init_schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/db/migration/V1__init_schema.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/db/migration/V2__add_completion_and_version.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/db/migration/V2__add_completion_and_version.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/carservice/CarServiceIntegrationTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/carservice/CarServiceTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/carservice/PricingPolicyTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/carservice/RepairOrderTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/BusinessException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/Car.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/CarRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/CarService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/CarServiceDemo.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/carservice/CarServiceDemo.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/Client.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/ClientRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/CorporateClient.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/DefaultPricingPolicy.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/Mechanic.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/MechanicRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/OrderStatus.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/PricingPolicy.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/RepairOrder.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/RepairOrderRepository.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/Specialization.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/carservice/Work.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/db/migration/V1__init_schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/db/migration/V1__init_schema.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/db/migration/V2__add_completion_and_version.sql" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/db/migration/V2__add_completion_and_version.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-carservice.CarServiceIntegrationTest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-carservice.CarServiceTest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-carservice.PricingPolicyTest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-carservice.RepairOrderTest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/carservice.CarServiceIntegrationTest.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/carservice.CarServiceTest.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/carservice.PricingPolicyTest.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/carservice.RepairOrderTest.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/carservice/CarServiceIntegrationTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/carservice/CarServiceTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/carservice/PricingPolicyTest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/carservice/RepairOrderTest.class" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Exception" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;KaterynaPele&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/KaterynaPele/pplab.git&quot;,
+    &quot;accountId&quot;: &quot;c5f3f8b4-5194-482e-b79e-139e17207a51&quot;
+  }
+}</component>
+  <component name="HttpClientOnboardingState"><![CDATA[{
+  "isOnboardingCommentShown": true
+}]]></component>
+  <component name="MavenRunner">
+    <option name="delegateBuildToMaven" value="true" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000013675262909" />
+      <entry key="MS500" value="1.0671718233034688" />
+      <entry key="S2" value="1.5090925998823104" />
+      <entry key="S5" value="1.7633412182683457" />
+      <entry key="S10" value="1.8736942094458204" />
+      <entry key="S30" value="1.965176276062639" />
+      <entry key="S60" value="2.113973192480144" />
+      <entry key="M2" value="2.542753740428413" />
+      <entry key="M5" value="3.515901623700547" />
+      <entry key="M10" value="4.366456887648919" />
+      <entry key="M15" value="4.879421191976671" />
+      <entry key="M30" value="5.993425281415405" />
+      <entry key="H1" value="7.424518144757427" />
+      <entry key="H2" value="8.771812755668265" />
+      <entry key="H4" value="9.7398178863898" />
+      <entry key="D1" value="10.76549963028212" />
+      <entry key="W1" value="10.965836112012159" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138326999179341" />
+      <entry key="MS500" value="1.0481117026157645" />
+      <entry key="S2" value="1.502308742220953" />
+      <entry key="S5" value="1.7601662171098078" />
+      <entry key="S10" value="1.8720066003404" />
+      <entry key="S30" value="1.9645868524562078" />
+      <entry key="S60" value="2.11366130609489" />
+      <entry key="M2" value="2.5425742834108003" />
+      <entry key="M5" value="3.5158088167593253" />
+      <entry key="M10" value="4.366401197867032" />
+      <entry key="M15" value="4.879380179727743" />
+      <entry key="M30" value="5.993398141240463" />
+      <entry key="H1" value="7.4244955232547625" />
+      <entry key="H2" value="8.771794737085184" />
+      <entry key="H4" value="9.739805854242748" />
+      <entry key="D1" value="10.765497012637688" />
+      <entry key="W1" value="10.965835719771947" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": true
+}]]></component>
+  <component name="ProjectId" id="3NOWDGS3t5lEjbo3kww5zLf3O1f" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.CarServiceDemo.executor": "Run",
+    "Maven.car-service [clean,install...].executor": "Run",
+    "Maven.car-service [clean].executor": "Run",
+    "Maven.car-service [compile].executor": "Run",
+    "Maven.car-service [dependency:resolve,-U].executor": "Run",
+    "Maven.car-service [install,--non-recursive].executor": "Run",
+    "Maven.car-service [spring-boot:run].executor": "Run",
+    "Maven.car-service [test,-Dgroups=integration].executor": "Run",
+    "Maven.car-service [test,-Dgroups=unit].executor": "Run",
+    "Maven.car-service [test].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.CarServiceDemo.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/RI-21/PP/lab/pom.xml",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.runner"
+  }
+}]]></component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn dependency:resolve -U" />
+      <command value="mvn test -Dgroups=unit" />
+      <command value="mvn test -Dgroups=integration" />
+      <command value="mvn spring-boot:run" />
+      <command value="mvn test" />
+    </option>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9a632474-265a-46bb-b993-2b38b5a00215" name="Changes" comment="" />
+      <created>1797118472514</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797118472514</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

@@ -1,0 +1,163 @@
+### 1. Реєстрація звичайного клієнта (201 Created)
+POST http://localhost:8080/api/clients
+Content-Type: application/json
+
+{
+  "id": "CL-101",
+  "name": "Олена Ковальчук"
+}
+
+### 2. Реєстрація корпоративного клієнта зі знижкою 10% на запчастини та 15% на роботу (201 Created)
+POST http://localhost:8080/api/clients
+Content-Type: application/json
+
+{
+  "id": "CL-CORP-1",
+  "name": "ТОВ Логістик Транс",
+  "partsDiscount": 10.00,
+  "laborDiscount": 15.00
+}
+
+### 3. Реєстрація автомобіля (201 Created)
+POST http://localhost:8080/api/cars
+Content-Type: application/json
+
+{
+  "vin": "WBA3A5C50DF123456",
+  "make": "BMW",
+  "model": "328i",
+  "year": 2020,
+  "ownerId": "CL-CORP-1"
+}
+
+### 4. Негативний сценарій: дублювання VIN-коду (409 Conflict + ProblemDetail)
+POST http://localhost:8080/api/cars
+Content-Type: application/json
+
+{
+  "vin": "WBA3A5C50DF123456",
+  "make": "BMW",
+  "model": "328i",
+  "year": 2020,
+  "ownerId": "CL-CORP-1"
+}
+
+### 5. Реєстрація механіка (201 Created)
+POST http://localhost:8080/api/mechanics
+Content-Type: application/json
+
+{
+  "id": "MECH-1",
+  "name": "Тарас Мельник",
+  "specialization": "ENGINE"
+}
+
+### 6. Створення замовлення (201 Created, статус CREATED)
+POST http://localhost:8080/api/orders
+Content-Type: application/json
+
+{
+  "orderId": "ORD-1001",
+  "vin": "WBA3A5C50DF123456"
+}
+
+### 7. Негативний сценарій: спроба погодити порожнє замовлення (422 Unprocessable Content)
+POST http://localhost:8080/api/orders/ORD-1001/approve
+
+### 8. Пакетне додавання двох робіт до замовлення (200 OK)
+POST http://localhost:8080/api/orders/ORD-1001/works/batch
+Content-Type: application/json
+
+{
+  "works": [
+    {
+      "description": "Заміна моторної оливи та фільтра",
+      "partsCost": 1500.00,
+      "laborCost": 600.00
+    },
+    {
+      "description": "Діагностика та заміна свічок запалювання",
+      "partsCost": 2000.00,
+      "laborCost": 800.00
+    }
+  ]
+}
+
+### 9. Діагностика замовлення (CREATED -> DIAGNOSED)
+POST http://localhost:8080/api/orders/ORD-1001/diagnose
+
+### 10. Погодження замовлення (DIAGNOSED -> APPROVED)
+POST http://localhost:8080/api/orders/ORD-1001/approve
+
+### 11. Негативний сценарій: запуск замовлення без призначеного механіка (422 Unprocessable Content)
+POST http://localhost:8080/api/orders/ORD-1001/start
+
+### 12. Призначення механіка на замовлення (200 OK, mechanic.busy = true)
+POST http://localhost:8080/api/orders/ORD-1001/assign-mechanic
+Content-Type: application/json
+
+{
+  "mechanicId": "MECH-1"
+}
+
+### 13. Початок виконання замовлення (APPROVED -> IN_PROGRESS)
+POST http://localhost:8080/api/orders/ORD-1001/start
+
+### 14. Негативний сценарій: спроба призначити зайнятого механіка на інше замовлення
+# 14a. Створюємо друге замовлення
+POST http://localhost:8080/api/orders
+Content-Type: application/json
+
+{
+  "orderId": "ORD-1002",
+  "vin": "WBA3A5C50DF123456"
+}
+
+### 14b. Додаємо роботу та погоджуємо ORD-1002
+POST http://localhost:8080/api/orders/ORD-1002/works
+Content-Type: application/json
+
+{
+  "description": "Балансування коліс",
+  "partsCost": 100.00,
+  "laborCost": 400.00
+}
+
+### 14c. Погоджуємо ORD-1002
+POST http://localhost:8080/api/orders/ORD-1002/approve
+
+### 14d. Намагаємося призначити зайнятого MECH-1 (422 Unprocessable Content)
+POST http://localhost:8080/api/orders/ORD-1002/assign-mechanic
+Content-Type: application/json
+
+{
+  "mechanicId": "MECH-1"
+}
+
+### 15. Негативний сценарій: спроба завершити ORD-1001, коли роботи ще не виконані (422)
+POST http://localhost:8080/api/orders/ORD-1001/complete
+
+### 16. Позначення обох робіт виконаними (індекси 0 та 1)
+POST http://localhost:8080/api/orders/ORD-1001/works/0/complete
+
+###
+POST http://localhost:8080/api/orders/ORD-1001/works/1/complete
+
+### 17. Завершення замовлення та розрахунок комерційної вартості зі знижкою (IN_PROGRESS -> COMPLETED)
+POST http://localhost:8080/api/orders/ORD-1001/complete
+
+### 18. Негативний сценарій: спроба змінити завершене замовлення (додати роботу -> 422)
+POST http://localhost:8080/api/orders/ORD-1001/works
+Content-Type: application/json
+
+{
+  "description": "Мийка кузова",
+  "partsCost": 0.00,
+  "laborCost": 300.00
+}
+
+### 19. Негативний сценарій: заборонений перехід зі стану COMPLETED у CANCELLED (422)
+POST http://localhost:8080/api/orders/ORD-1001/cancel
+
+### 20. Отримання списку завершених замовлень за фільтром статусу (200 OK)
+GET http://localhost:8080/api/orders?status=COMPLETED

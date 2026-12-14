@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 57ed9d28-c266-46f8-8bd6-f0ac3bb15599
+
+localResources:
+  collections:
+    - ..\car-service.postman_collection.json
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ..\postman\collections\Car Service API (Lab 4): 21127168-9a3a-4c29-a6ec-5adecbf392a7

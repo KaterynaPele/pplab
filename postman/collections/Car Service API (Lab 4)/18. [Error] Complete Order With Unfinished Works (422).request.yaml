@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8080/api/orders/ORD-1001/complete
+method: POST
+order: 18000

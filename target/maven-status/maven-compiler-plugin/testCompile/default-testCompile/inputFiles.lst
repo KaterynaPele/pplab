@@ -1,4 +1,7 @@
-D:\RI-21\PP\lab\src\test\java\carservice\CarServiceIntegrationTest.java
-D:\RI-21\PP\lab\src\test\java\carservice\CarServiceTest.java
-D:\RI-21\PP\lab\src\test\java\carservice\PricingPolicyTest.java
-D:\RI-21\PP\lab\src\test\java\carservice\RepairOrderTest.java
+D:\RI-21\PP\lab\src\test\java\carservice\e2e\CarServiceE2ETest.java
+D:\RI-21\PP\lab\src\test\java\carservice\integration\AbstractPostgresIntegrationTest.java
+D:\RI-21\PP\lab\src\test\java\carservice\integration\OrderTransactionIntegrationTest.java
+D:\RI-21\PP\lab\src\test\java\carservice\integration\OrderWebIntegrationTest.java
+D:\RI-21\PP\lab\src\test\java\carservice\unit\PricingPolicyTest.java
+D:\RI-21\PP\lab\src\test\java\carservice\unit\RepairOrderServiceTest.java
+D:\RI-21\PP\lab\src\test\java\carservice\unit\RepairOrderTest.java

@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8080/api/orders/ORD-1001/works
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "description": "Мийка кузова",
+      "partsCost": 0.00,
+      "laborCost": 300.00
+    }
+order: 22000

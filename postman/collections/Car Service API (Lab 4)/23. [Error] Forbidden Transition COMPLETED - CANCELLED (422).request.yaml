@@ -1,0 +1,5 @@
+$kind: http-request
+name: 23. [Error] Forbidden Transition COMPLETED -> CANCELLED (422)
+url: http://localhost:8080/api/orders/ORD-1001/cancel
+method: POST
+order: 23000

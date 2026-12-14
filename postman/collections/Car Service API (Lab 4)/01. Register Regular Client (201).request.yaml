@@ -1,0 +1,14 @@
+$kind: http-request
+name: 01. Register Regular Client (201)
+url: http://localhost:8080/api/clients
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "id": "CL-102",
+      "name": "Олена Ковальчук"
+    }
+order: 1000

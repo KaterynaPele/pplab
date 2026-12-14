@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:8080/api/orders/ORD-1001/assign-mechanic
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "mechanicId": "MECH-1"
+    }
+order: 12000

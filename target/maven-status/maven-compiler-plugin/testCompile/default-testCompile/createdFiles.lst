@@ -1,4 +1,7 @@
-carservice\CarServiceIntegrationTest.class
-carservice\CarServiceTest.class
-carservice\RepairOrderTest.class
-carservice\PricingPolicyTest.class
+carservice\integration\OrderWebIntegrationTest.class
+carservice\integration\AbstractPostgresIntegrationTest.class
+carservice\unit\PricingPolicyTest.class
+carservice\unit\RepairOrderServiceTest.class
+carservice\integration\OrderTransactionIntegrationTest.class
+carservice\unit\RepairOrderTest.class
+carservice\e2e\CarServiceE2ETest.class

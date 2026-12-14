@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://localhost:8080/api/orders/ORD-1001/works/batch
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "works": [
+        {
+          "description": "Заміна моторної оливи та фільтра",
+          "partsCost": 1500.00,
+          "laborCost": 600.00
+        },
+        {
+          "description": "Діагностика та заміна свічок запалювання",
+          "partsCost": 2000.00,
+          "laborCost": 800.00
+        }
+      ]
+    }
+order: 8000
